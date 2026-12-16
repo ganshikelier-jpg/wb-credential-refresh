@@ -1,0 +1,10 @@
+# 明文凭据 / 临时产物（绝不提交）
+*.info
+*-archive/
+archive/
+phone-backup/
+wb-state.json
+verify.sh
+wbver.txt
+node_modules/
+*.log
