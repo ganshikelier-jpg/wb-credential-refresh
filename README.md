@@ -1,4 +1,6 @@
 # wb-credential-refresh
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 
 **WorkBuddy 凭据刷新（PC 桌面版 → 手机 DSH Go）** —— 一个给 DSH（DeepSeek Harness）用的 Skill：把 PC 端 WorkBuddy 桌面版的登录凭据解密、转换成手机插件认的明文格式，并通过 adb 推送到手机里，解决手机端掉登录 / 凭据过期 / PC 重新登录后需要同步的问题。
 
